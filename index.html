@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+        <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  
+    <nav class="main-navbar py-2">
+  <div class="container d-flex justify-content-between align-items-center">
+<div class="d-flex align-items-center gap-2">
+    <span class="logo-icon">
+       <i class="fa-solid fa-utensils"></i>
+</span>
+        <div class="navbar-title">
+            <h5 class="mb-0">What's For Dinner</h5>
+            <p class="mb-0">Your daily meal inspiration</p>
+        </div>
+
+    </div>
+
+    <div class="nav-right d-flex align-items-center gap-3">
+       <i class="fa-solid fa-bookmark nav-icon"></i>
+           <i class="fa-solid fa-clock-rotate-left nav-icon"></i>
+ <i class="fa-solid fa-gear nav-icon"></i>
+
+        <img src="./images/avatar-4.jpg" alt="Profile-pic" width="40" height="40" class="profile-img">
+
+    </div>
+  </div>
+</nav>
+
+<section class="recipe-section">
+    <div class="container">
+ 
+
+        <div class="recipe-card row">
+
+            <div class="col-lg-5 recipe-left">
+
+                <div class="recipe-image">
+
+                    <img
+                        id="recipe-image"
+                        src="./images/chicken stir-684f208fb84b.avif"
+                        alt="Recipe Image"
+                    >
+
+                    <div class="image-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <span class="recipe-rating-value" id="recipe-rating">4.5</span>
+                        <span id="rating-reviews">(324 reviews)</span>
+                    </div>
+
+                    <div class="recipe-info">
+
+                        <div class="info-item">
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Prep Time</span>
+                            <span class="info-value" id="prep-time">20 min</span>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fa-solid fa-fire-burner"></i>
+                            <span>Cook Time</span>
+                            <span class="info-value" id="cook-time">30 min</span>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fa-solid fa-users"></i>
+                            <span>Servings</span>
+                            <span class="info-value" id="servings">4 people</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-7 recipe-right">
+
+                <div class="recipe-details" id="recipe-details">
+
+                    <div class="recipe-header">
+
+                        <div class="recipe-badges">
+                            <span class="recipe-badge easy-badge" id="recipe-difficulty">
+                                Easy
+                            </span>
+
+                            <span class="recipe-badge category-badge" id="recipe-category">
+                                Asian
+                            </span>
+                        </div>
+  <div class="recipe-title-row">
+
+                            <div>
+                                <h2 id="recipe-name">Chicken Stir-Fry</h2>
+
+                                <p id="recipe-description">
+                                    Quick and healthy stir-fry With colorful vegetables
+                                </p>
+                            </div>
+
+                            <div class="recipe-actions">
+
+                                <button type="button" class="action-btn" aria-label="Save recipe">
+                                    <i class="fa-solid fa-bookmark"></i>
+                                </button>
+
+                                <button type="button" class="action-btn" aria-label="Share recipe">
+                                    <i class="fa-solid fa-share-nodes"></i>
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                        <div class="preparation-alert" id="preparation-alert">
+
+                            <div class="alert-icon">
+                               <i class="fa-solid fa-triangle-exclamation"></i>
+                            </div>
+
+                            <div class="alert-content">
+                                <h5>Extended Preparation Time</h5>
+
+                                <p>
+                                    This recipe requires more than 45 minutes to prepare.
+                                    Plan accordingly!
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                  
+                    <ul class="nav nav-underline recipe-nav"
+                        id="recipeTabs"
+                        role="tablist">
+
+                        <li class="nav-item" role="presentation">
+                            <button
+                                class="nav-link active recipe-nav-link"
+                                id="ingredients-tab"
+                                data-bs-toggle="tab"
+                                data-bs-target="#ingredients"
+                                type="button"
+                                role="tab"
+                                aria-controls="ingredients"
+                                aria-selected="true">
+
+                                <i class="fa-solid fa-list-check"></i>
+                                Ingredients
+
+                            </button>
+                        </li>
+
+                        <li class="nav-item" role="presentation">
+                            <button
+                                class="nav-link recipe-nav-link"
+                                id="instructions-tab"
+                                data-bs-toggle="tab"
+                                data-bs-target="#instructions"
+                                type="button"
+                                role="tab"
+                                aria-controls="instructions"
+                                aria-selected="false">
+
+                                <i class="fa-solid fa-book-open"></i>
+                                Instructions
+
+                            </button>
+                        </li>
+
+                        <li class="nav-item" role="presentation">
+                            <button
+                                class="nav-link recipe-nav-link"
+                                id="nutrition-tab"
+                                data-bs-toggle="tab"
+                                data-bs-target="#nutrition"
+                                type="button"
+                                role="tab"
+                                aria-controls="nutrition"
+                                aria-selected="false">
+
+                                <i class="fa-solid fa-chart-pie"></i>
+                                Nutrition
+
+                            </button>
+                        </li>
+
+                        <li class="nav-item" role="presentation">
+                            <button
+                                class="nav-link recipe-nav-link"
+                                id="tips-tab"
+                                data-bs-toggle="tab"
+                                data-bs-target="#tips"
+                                type="button"
+                                role="tab"
+                                aria-controls="tips"
+                                aria-selected="false">
+
+                                <i class="fa-solid fa-lightbulb"></i>
+                                Chef's Tips
+
+                            </button>
+                        </li>
+
+                    </ul>
+
+                    <div class="tab-content recipe-tab-content">
+
+                        <div
+                            class="tab-pane fade show active"
+                            id="ingredients"
+                            role="tabpanel"
+                            aria-labelledby="ingredients-tab"
+                            tabindex="0">
+
+                            <h5>Ingredients</h5>
+
+                            <ol class="ingredients-list" id="ingredients-list">
+                                <li>
+                                    <span class="ingredient-number">1</span>
+                                    500g chicken breast, sliced
+                                </li>
+                                <li>
+                                    <span class="ingredient-number">2</span>
+                                     bell peppers, sliced
+                                    </li>
+                                <li><span class="ingredient-number">3</span> 
+                                    broccoli head, florets
+                                </li>
+                                <li><span class="ingredient-number">4</span>
+                                     carrots, julienned
+                                    </li>
+                                <li><span class="ingredient-number">5</span> 
+                                  3 tablespoons soy sauce
+                                </li>
+                                <li><span class="ingredient-number">6</span>
+                                     tablespoons oyster sauce
+                                    </li>
+                                <li><span class="ingredient-number">7</span> 
+                                    tablespoon sesame oil
+                                </li>
+                                <li><span class="ingredient-number">8</span> 
+                                    ginger, grated
+                                </li>
+                            </ol>
+
+                        </div>
+
+                        <div
+                            class="tab-pane fade"
+                            id="instructions"
+                            role="tabpanel"
+                            aria-labelledby="instructions-tab"
+                            tabindex="0">
+
+                            <h5>Instructions</h5>
+
+                            <ol class="instructions-list" id="instructions-list">
+                                <li>  <span class="instruction-number">1</span>
+                                    Mix soy sauce, oyster sauce, and sesame oil for the sauce.
+                                </li>
+                                <li>  <span class="instruction-number">2</span>
+                                    Heat wok over high heat with oil. Cook chicken until golden, remove and set aside.
+                                </li>
+                                <li>  <span class="instruction-number">3</span>
+                                    Add more oil if needed. Stir-fry garlic and ginger for 30 seconds.
+                                </li>
+                                <li>  <span class="instruction-number">4</span>
+                                    Add vegetables, starting with hardest ones (carrots, broccoli). Cook for 3-4 minutes.
+                                </li>
+                                <li>  <span class="instruction-number">5</span>
+                                    Return chicken to wok, add bell peppers and sauce. Toss for 2 minutes.
+                                </li>
+                                <li>  <span class="instruction-number">6</span>
+                                    Serve immediately over steamed rice or noodles.
+                                </li>
+                            </ol>
+
+                        </div>
+
+                        <div
+                            class="tab-pane fade"
+                            id="nutrition"
+                            role="tabpanel"
+                            aria-labelledby="nutrition-tab"
+                            tabindex="0">
+
+                            <h5>Nutrition Information</h5>
+
+                            <div class="nutrition-list" id="nutrition-list">
+
+                                <div class="nutrition-item">
+                                    <div class="nutrition-icon calories-icon">
+                                        <i class="fa-solid fa-fire"></i>
+                                    </div>
+
+                                    <span>Calories</span>
+                              <span class="nutrition-value" id="calories-value">380 kcal</span>
+                                </div>
+
+                                <div class="nutrition-item">
+                                    <div class="nutrition-icon protein-icon">
+                                        <i class="fa-solid fa-dumbbell"></i>
+                                    </div>
+
+                                    <span>Protein</span>
+                                    <span class="nutrition-value" id="protein-value">14g</span>
+                                </div>
+
+                                <div class="nutrition-item">
+                                    <div class="nutrition-icon carbs-icon">
+                                        <i class="fa-solid fa-wheat-awn"></i>
+                                    </div>
+
+                                    <span>Carbohydrates</span>
+                                    <span class="nutrition-value" id="carbs-value">48g</span>
+                                </div>
+
+                                <div class="nutrition-item">
+                                    <div class="nutrition-icon fat-icon">
+                                        <i class="fa-solid fa-droplet"></i>
+                                    </div>
+
+                                    <span>Fat</span>
+                                    <span class="nutrition-value" id="fat-value">16g</span>
+                                </div>
+
+                                <div class="nutrition-item">
+                                    <div class="nutrition-icon fiber-icon">
+                                        <i class="fa-solid fa-seedling"></i>
+                                    </div>
+
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value" id="fiber-value">12g</span>
+                                </div>
+
+                                <div class="nutrition-item">
+                                    <div class="nutrition-icon sodium-icon">
+                                        <i class="fa-solid fa-cube"></i>
+                                    </div>
+
+                                    <span>Sodium</span>
+                                    <span class="nutrition-value" id="sodium-value">480mg</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div
+                            class="tab-pane fade"
+                            id="tips"
+                            role="tabpanel"
+                            aria-labelledby="tips-tab"
+                            tabindex="0">
+
+        <ul class="tips-list" id="tips-list">
+         <li> 
+        <span class="tip-check">
+            <i class="fa-solid fa-check"></i>
+        </span>
+        Cut all ingredients before starting to cook
+    </li>
+                                <li> <span class="tip-check">
+            <i class="fa-solid fa-check"></i>
+        </span>
+        Keep heat high for authentic stir-fry texture
+    </li>
+                                <li> <span class="tip-check">
+            <i class="fa-solid fa-check"></i>
+        </span>
+        Don't overcrowd the wok or vegetables will steam
+    </li>
+                                <li> <span class="tip-check">
+            <i class="fa-solid fa-check"></i>
+        </span>Add cashews or peanuts for extra crunch
+    </li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                    <div class="try-recipe-container">
+
+                        <button type="button" class="try-recipe-btn" id="try-recipe-btn">
+                            <i class="fa-solid fa-arrows-rotate"></i>
+                            Try Another Recipe
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<script src="./js/bootstrap.bundle.min.js"></script>
+<script src="./js/main.js"></script>
+</body>
+</html>
